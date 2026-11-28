@@ -18,7 +18,7 @@
 ]]
 
 -- Set these two lines once, when the official repository exists (tools/configure_repo.py does it for you).
-local REPO = "YOUR_GITHUB_USER/YOUR_REPO"
+local REPO = "omartherealxd/NexoR-UI"
 local BASE_URL = "https://raw.githubusercontent.com/" .. REPO
 
 -- Written by tools/build.py from the VERSION file. The default load is this exact release.
