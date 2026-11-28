@@ -1,129 +1,62 @@
 <div align="center">
-  <img src="https://github.com/omartherealxd.png" width="140" height="140" alt="Omartf14 GitHub Avatar" style="border-radius: 50%;" />
+  <br />
+  <img src="https://github.com/omartherealxd.png" width="145" height="145" alt="NexoR UI Logo" style="border-radius: 50%; border: 3px solid #FF6A00;" />
+
   <h1>NexoR UI</h1>
-  <p><strong>A modern, customizable, and feature-rich Roblox UI library.</strong></p>
+  <p><strong>A modern, modular, and high-craft Luau UI library for Roblox.</strong></p>
 
   <p>
-    <img src="https://img.shields.io/badge/Version-1.0.0-FF6A00?style=for-the-badge" alt="Version" />
-    <img src="https://img.shields.io/badge/Language-Luau-00A2FF?style=for-the-badge&logo=roblox&logoColor=white" alt="Luau" />
-    <img src="https://img.shields.io/badge/Platform-Roblox-151515?style=for-the-badge&logo=roblox&logoColor=FF6A00" alt="Platform" />
-    <img src="https://img.shields.io/badge/Developer-Solo_Project-D94A00?style=for-the-badge" alt="Solo Project" />
+    <a href="https://github.com/omartherealxd/NexoR-UI/releases">
+      <img src="https://img.shields.io/badge/Release-v1.0.0-FF6A00?style=for-the-badge&logo=github&logoColor=white" alt="Version 1.0.0" />
+    </a>
+    <img src="https://img.shields.io/badge/Language-Luau-00A2FF?style=for-the-badge&logo=roblox&logoColor=white" alt="Language Luau" />
+    <img src="https://img.shields.io/badge/Platform-Roblox-151515?style=for-the-badge&logo=roblox&logoColor=FF6A00" alt="Platform Roblox" />
+    <img src="https://img.shields.io/badge/Maintained_By-Omartf14-D94A00?style=for-the-badge" alt="Solo Developer" />
   </p>
 
   <p>
     <a href="#-installation">Installation</a> •
     <a href="#-quick-start">Quick Start</a> •
-    <a href="#-features">Features</a> •
-    <a href="#-api-overview">API Overview</a> •
+    <a href="#-features--architecture">Features</a> •
+    <a href="#-api-reference">API Reference</a> •
+    <a href="#-visual-identity">Visual Identity</a> •
     <a href="#-documentation">Documentation</a>
   </p>
 </div>
 
 ---
 
-## 📖 About NexoR
+## 📖 Overview
 
-**NexoR** is an independent Roblox UI library engineered to deliver a modern, customizable, and fluid interface experience for Roblox projects.
+**NexoR UI** is an independent Roblox interface library designed to deliver a smooth, highly customizable, and visually cohesive user experience for Luau projects.
 
-The library prioritizes visual polish, modular flexibility, performance, and developer ergonomics—featuring a complete suite of UI components, dynamic themes, an animation engine, persistent configuration tools, and multi-language localization.
+Built around modularity and visual precision, NexoR combines **23 UI components**, a live **Theme & Animation Studio**, **multi-language localization**, and **profile configuration management** inside a clean, self-contained architecture.
 
-> **One creator. One vision. One project. NexoR.**
-
-### Project Identity
-
-| Attribute | Details |
-| :--- | :--- |
-| **Project** | NexoR UI |
-| **Creator & Founder** | [Omartf14](https://github.com/omartherealxd) |
-| **Development Team** | 1 Sole Developer |
-| **Platform** | Roblox |
-| **Language** | Luau |
-| **Current Version** | `1.0.0` |
-
----
-
-## ✨ Features
-
-### 🧩 UI Components (23 Planned)
-
-<details>
-<summary><strong>Click to view all 23 UI components</strong></summary>
-<br>
-
-| Component | Description |
-| :--- | :--- |
-| **Button** | Interactive action buttons |
-| **Toggle** | Boolean on/off switches |
-| **Slider** | Adjustable numeric range controls |
-| **Dropdown** | Single-option selection menu |
-| **MultiDropdown** | Multiple-option selection menu |
-| **Textbox** | Text input fields |
-| **Keybind** | Custom keyboard shortcut listeners |
-| **ColorPicker** | Interactive RGB/HSV color customization |
-| **Label** | Simple single-line text display |
-| **Paragraph** | Extended multi-line text blocks |
-| **Separator** | Visual section dividers |
-| **Badge** | Compact status indicators |
-| **InfoPanel** | Highlighted information callouts |
-| **ProgressBar** | Visual progress indicators |
-| **Loader** | Animated loading states |
-| **Section** | Structural containers to organize elements |
-| **Search** | Real-time component filtering |
-| **Dialog** | Modal dialog windows |
-| **Confirm** | User confirmation prompts |
-| **Popup** | Floating contextual overlays |
-| **Tooltip** | Hover-triggered contextual hints |
-| **Notification** | Toast notification system |
-| **Radial Wheel Menu** | Circular quick-selection menu |
-
-</details>
-
-### 🖥️ Interface Pages
-The interface is cleanly organized into **10 core views**:
-1. `Dashboard` — Overview and quick stats
-2. `UI Components` — Live component showcase
-3. `Appearance` — Layout and visual adjustments
-4. `Theme Studio` — Real-time theme editor
-5. `Animation Studio` — Motion and easing controls
-6. `Mobile HUD` — Touch-friendly controls
-7. `Configuration Manager` — Save/load user profiles
-8. `Notification Center` — Alert history and logs
-9. `Settings` — Core library preferences
-10. `About NexoR` — Version, credits, and creator info
-
-### 🎨 Themes & Visual Identity
-NexoR ships with **5 built-in themes** and supports registering custom themes at runtime:
-* **NexoR Orange** *(Default)*
-* **Dark Modern**
-* **Midnight**
-* **Liquid Glass**
-* **Minimal**
-
-#### Core Color Palette
-
-| Role | Hex | Preview |
-| :--- | :--- | :--- |
-| **Primary Orange** | `#FF6A00` | ![#FF6A00](https://placehold.co/15x15/FF6A00/FF6A00.png) |
-| **Dark Orange** | `#D94A00` | ![#D94A00](https://placehold.co/15x15/D94A00/D94A00.png) |
-| **Light Orange** | `#FF8C32` | ![#FF8C32](https://placehold.co/15x15/FF8C32/FF8C32.png) |
-| **Background** | `#080808` | ![#080808](https://placehold.co/15x15/080808/080808.png) |
-| **Secondary Background** | `#151515` | ![#151515](https://placehold.co/15x15/151515/151515.png) |
-| **Borders** | `#292929` | ![#292929](https://placehold.co/15x15/292929/292929.png) |
-| **Text** | `#FFFFFF` | ![#FFFFFF](https://placehold.co/15x15/FFFFFF/FFFFFF.png) |
-
-### ⚙️ Additional Systems
-* **Animation Studio:** Control animation speed, easing styles, intensity, global toggles, and reduced-motion accessibility.
-* **Configuration Manager:** Save, load, rename, delete, and auto-load default profiles with persistent flag storage (when a compatible storage adapter is available).
-* **Localization (10 Languages):** Built-in support for `English`, `Spanish`, `Portuguese`, `French`, `German`, `Italian`, `Russian`, `Japanese`, `Korean`, and `Chinese`.
-* **Adaptive Layout:** Draggable windows, minimize states, floating reopen button, compact mode, mobile layout, and dynamic UI scaling.
-* **Cosmetic Ranks:** Display visual presentation badges (`Owner`, `Admin`, `Tester`, `VIP`, `Premium`, `Member`, `No Member`). *Note: Ranks are purely cosmetic and do not grant automatic privileges.*
+<table>
+  <tr>
+    <td><strong>🏗️ Architecture</strong></td>
+    <td>Modular Luau design with separated core, components, themes, animations, localization, and config layers.</td>
+  </tr>
+  <tr>
+    <td><strong>🎨 Customization</strong></td>
+    <td>5 curated themes, custom theme registration, dynamic UI scaling, compact mode, and mobile HUD support.</td>
+  </tr>
+  <tr>
+    <td><strong>⚡ Motion Engine</strong></td>
+    <td>Dedicated Animation Studio with speed, intensity, easing curves, and reduced-motion accessibility controls.</td>
+  </tr>
+  <tr>
+    <td><strong>🌍 Global Ready</strong></td>
+    <td>Native localization architecture supporting 10 languages out of the box.</td>
+  </tr>
+</table>
 
 ---
 
 ## 📦 Installation
 
-### Basic Loader
-Load the latest compiled distribution directly via `loadstring`:
+### 1. Standard Distribution (Recommended)
+Load the compiled stable build directly into your Luau environment:
 
 ```lua
 local NexoR = loadstring(
@@ -132,58 +65,64 @@ local NexoR = loadstring(
 
 
 
-Configurable Loader
+2. Configurable Loader
 
 
-Specify a target version, release channel, or minified build using the loader script:
+Use loader.lua to specify a version, release channel, or minified bundle:
 
 
 local NexoR = loadstring(
     game:HttpGet("[https://raw.githubusercontent.com/omartherealxd/NexoR-UI/main/loader/loader.lua](https://raw.githubusercontent.com/omartherealxd/NexoR-UI/main/loader/loader.lua)")
 )({
     Version = "1.0.0",
-    Channel = "stable",
+    Channel = "stable", -- "stable" | "dev"
     Minified = false
 })
 
 
-OptionTypeDescription
-VersionstringTarget library version (e.g., "1.0.0")
-ChannelstringRelease channel ("stable" or "dev")
-MinifiedbooleanLoad the minified production bundle
-BaseUrlstringCustom source repository URL
+ParameterTypeDefaultDescription
+Versionstring"1.0.0"Target library release version
+Channelstring"stable"Release branch channel ("stable" or "dev")
+MinifiedbooleanfalseLoads NexoR.min.lua when set to true
+BaseUrlstringRepo URLCustom raw repository endpoint
+
+
+Note: Ensure the target dist/ or loader/ files are published on the corresponding branch before invoking game:HttpGet.
 
 
 🚀 Quick Start
+
+
+Create a window, trigger a notification, and populate tabs and sections in a few lines of Luau:
 
 
 local NexoR = loadstring(
     game:HttpGet("[https://raw.githubusercontent.com/omartherealxd/NexoR-UI/main/dist/NexoR.lua](https://raw.githubusercontent.com/omartherealxd/NexoR-UI/main/dist/NexoR.lua)")
 )()
 
--- Create Main Window
+-- 1. Initialize the Main Window
 local Window = NexoR:CreateWindow({
     Title = "NexoR",
     Subtitle = "Modern UI Library"
 })
 
--- Send Welcome Notification
+-- 2. Trigger a Welcome Notification
 Window:Notify({
-    Title = "NexoR",
-    Content = "Interface initialized successfully."
+    Title = "NexoR Initialized",
+    Content = "Interface loaded and ready."
 })
 
--- Create Tab & Section
-local Tab = Window:CreateTab({
+-- 3. Create a Tab & Section
+local DashboardTab = Window:CreateTab({
     Name = "Dashboard"
 })
 
-local Section = Tab:CreateSection({
-    Name = "Main Controls"
+local MainSection = DashboardTab:CreateSection({
+    Name = "Player Controls"
 })
 
--- Add a Slider Component
-Section:CreateSlider({
+-- 4. Add Interactive Components
+MainSection:CreateSlider({
     Name = "WalkSpeed",
     Min = 16,
     Max = 200,
@@ -192,14 +131,88 @@ Section:CreateSlider({
 
 
 
-📚 API Overview
+✨ Features & Architecture
+
+
+🧩 UI Component Suite (23 Planned)
 
 
 <details>
-<summary><strong>Library Methods & Properties</strong></summary>
+<summary><strong>Click to expand the full 23-component catalog</strong></summary>
+<br />
+
+CategoryComponentDescription
+Inputs & ActionsButtonInteractive trigger buttons
+ToggleBoolean state switches
+SliderNumeric range sliders
+DropdownSingle-item selection menus
+MultiDropdownMulti-item selection menus
+TextboxText input fields
+KeybindKeyboard shortcut listeners
+ColorPickerInteractive color selection controls
+Display & FeedbackLabelSingle-line text elements
+ParagraphMulti-line formatted text blocks
+BadgeCompact status tags
+InfoPanelHighlighted information callout panels
+ProgressBarVisual completion indicators
+LoaderAnimated loading spinners/indicators
+Layout & NavigationSectionGrouped component containers
+SeparatorClean horizontal dividers
+SearchReal-time component & option search
+Radial Wheel MenuCircular quick-action selection wheel
+Overlays & AlertsDialogModal dialog windows
+ConfirmAction confirmation prompts
+PopupContextual floating popups
+TooltipHover-triggered informational hints
+NotificationNon-intrusive toast notification system
 
 
--- Core Methods
+</details>
+
+
+🖥️ Interface Pages (10 Built-In Views)
+
+#PagePurpose#PagePurpose
+01DashboardCentral hub & status overview06Mobile HUDTouch-optimized overlay controls
+02UI ComponentsInteractive component showcase07Configuration ManagerProfile save, load & auto-load
+03AppearanceLayout, scaling & compact mode08Notification CenterAlert logs & history
+04Theme StudioLive theme preview & editor09SettingsCore runtime preferences
+05Animation StudioSpeed, easing & motion tuning10About NexoRVersion, credits & creator info
+
+
+🎨 Themes, Motion & Localization
+
+
+
+
+5 Built-In Themes: NexoR Orange, Dark Modern, Midnight, Liquid Glass, and Minimal — plus full support for registering custom themes via NexoR:RegisterTheme().
+
+
+Animation Studio: Fine-tune animation speed, easing curves, motion intensity, global animation toggles, and Reduced Motion mode.
+
+
+Configuration Manager: Save, load, rename, delete, and set default profiles with automatic loading and persistent flags (when a compatible storage adapter is present).
+
+
+10 Supported Languages: English, Spanish, Portuguese, French, German, Italian, Russian, Japanese, Korean, and Chinese.
+
+
+Adaptive Window Controls: Draggable frame, minimize state, floating reopen button, compact mode, mobile layout, and UI scaling.
+
+
+Cosmetic Ranks: Visual identity badges (Owner, Admin, Tester, VIP, Premium, Member, No Member). Ranks are purely presentational and do not grant automatic permissions.
+
+
+
+
+📚 API Reference
+
+
+<details>
+<summary><strong>Core Library Methods & Read-Only Properties</strong></summary>
+
+
+-- Library Methods
 NexoR:CreateWindow(config)
 NexoR:RegisterTheme(theme)
 NexoR:AddTranslations(language, translations)
@@ -209,11 +222,11 @@ NexoR:Notify(config)
 NexoR:Destroy()
 
 -- Read-Only Properties
-NexoR.Version
-NexoR.Ranks
-NexoR.Themes
-NexoR.Languages
-NexoR.Windows
+NexoR.Version    -- Current library version string
+NexoR.Ranks      -- Registered cosmetic rank definitions
+NexoR.Themes     -- Available theme registry
+NexoR.Languages  -- Registered localization dictionaries
+NexoR.Windows    -- Active window instances
 
 
 
@@ -243,12 +256,33 @@ Section:CreateSlider(config)
 </details>
 
 
-🛠️ Requirements
+Refer to docs/API.md for full parameter schemas, callbacks, and return values.
+
+
+🎨 Visual Identity
+
+
+NexoR is designed around a high-contrast dark palette accented with vibrant orange highlights:
+
+TokenHexSwatchUsage
+Primary Orange#FF6A00Primary accents, active toggles, highlights
+Dark Orange#D94A00Pressed states, gradients, secondary accents
+Light Orange#FF8C32Hover states, glowing borders
+Background#080808Main window canvas
+Secondary Background#151515Cards, sections, inputs, sidebars
+Borders#292929Subtle structural dividers and strokes
+Text#FFFFFFPrimary typography
+
+
+🛠️ Runtime Requirements & Versioning
+
+
+Environment Requirements
 
 
 
 
-Roblox environment capable of executing Luau
+Roblox client/runtime supporting Luau execution
 
 
 loadstring and game:HttpGet enabled
@@ -262,7 +296,25 @@ Access to Players.LocalPlayer and PlayerGui (or a compatible UI container)
 
 
 
-📁 Project Structure
+Semantic Versioning & Channels
+
+
+NexoR follows Semantic Versioning (MAJOR.MINOR.PATCH — e.g., v1.0.0, v1.1.0, v1.1.1, v2.0.0):
+
+ChannelBranchDescription
+stablemainVerified, production-ready releases
+devdevActive development and experimental updates
+
+
+📁 Project Structure & Documentation
+
+
+<table>
+<tr>
+<td valign="top" width="48%">
+
+
+Repository Layout
 
 
 NexoR-UI/
@@ -279,15 +331,6 @@ NexoR-UI/
 │   ├── NexoR.lua
 │   └── NexoR.min.lua
 ├── docs/
-│   ├── API.md
-│   ├── Components.md
-│   ├── Themes.md
-│   ├── Animations.md
-│   ├── Localization.md
-│   ├── Configuration.md
-│   ├── Ranks.md
-│   ├── Runtime.md
-│   └── Publishing.md
 ├── examples/
 ├── server/
 ├── tests/
@@ -299,65 +342,46 @@ NexoR-UI/
 
 
 
-🏷️ Versioning & Release Channels
+</td>
+<td valign="top" width="52%">
 
 
-NexoR adheres to Semantic Versioning (MAJOR.MINOR.PATCH):
+Documentation Index (/docs)
+
+FileDescription
+API.mdMain API reference
+Components.mdUI component documentation
+Themes.mdTheme customization & creation
+Animations.mdAnimation & easing configuration
+Localization.mdMulti-language support
+Configuration.mdProfile & flag persistence
+Ranks.mdCosmetic rank badges
+Runtime.mdRuntime environment specs
+Publishing.mdBuild & release pipeline
 
 
+</td>
+</tr>
+</table>
 
 
-v1.0.0 — Initial stable release
-
-
-v1.1.0 — New features and components
-
-
-v1.1.1 — Bug fixes and performance patches
-
-
-v2.0.0 — Major architectural updates
-
-
-
-ChannelBranchPurpose
-stablemainProduction-ready public releases
-devdevActive development and experimental builds
-
-
-📄 Documentation
-
-
-Detailed guides and API specifications are maintained in the /docs directory:
-
-DocumentTopic
-API.mdComplete API reference
-Components.mdComponent properties and callbacks
-Themes.mdCreating and registering custom themes
-Animations.mdEasing curves and motion settings
-Localization.mdAdding custom language dictionaries
-Configuration.mdProfile saving and storage adapters
-Ranks.mdCosmetic rank badges and verification
-Runtime.mdEnvironment compatibility
-Publishing.mdBuild pipeline and release workflow
-
-
-👨‍💻 Creator
+👨‍💻 Creator & Maintenance
 
 
 <div align="center">
-<img src="https://github.com/omartherealxd.png" width="100" height="100" alt="Omartf14" style="border-radius: 50%;" />
+<img src="https://github.com/omartherealxd.png" width="110" height="110" alt="Omartf14" style="border-radius: 50%; border: 2px solid #FF6A00;" />
 <h3>Omartf14</h3>
 <p><strong>Creator · Founder · Sole Developer</strong></p>
 <p>
 <a href="https://github.com/omartherealxd">
-<img src="https://img.shields.io/badge/GitHub-@omartherealxd-151515?style=flat-square&logo=github" alt="GitHub Profile" />
+<img src="https://img.shields.io/badge/GitHub-@omartherealxd-151515?style=for-the-badge&logo=github&logoColor=FF6A00" alt="Omartf14 GitHub" />
 </a>
 </p>
+<p><em>One creator. One vision. One project. NexoR.</em></p>
 </div>
 
 
-NexoR is designed, programmed, documented, and maintained independently by Omartf14—covering architecture, UI/UX design, animation systems, localization, and release management.
+NexoR is an independent solo project. All core architecture, UI/UX design, component engineering, animation systems, localization, documentation, and release maintenance are handled directly by Omartf14.
 
 
 🙏 Credits & License
@@ -365,27 +389,21 @@ NexoR is designed, programmed, documented, and maintained independently by Omart
 
 
 
-Inspiration: Acknowledges WindUI for MIT-licensed architectural patterns and inspiration. See THIRD_PARTY_NOTICES for full attributions.
+Inspiration: Acknowledges WindUI for MIT-licensed architectural patterns and inspiration. Refer to THIRD_PARTY_NOTICES for full attributions.
 
 
-License: Distributed under the terms specified in the LICENSE file.
+License: Distributed under the terms specified in LICENSE.
 
 
 
 
 <div align="center">
-
-
-<strong>NexoR UI — Built with vision, developed independently.</strong>
-
-Created by <a href="https://github.com/omartherealxd">Omartf14</a>
+<br />
+<strong>NexoR UI — Built with vision, developed independently.</strong><br />
+Created and maintained by <a href="https://github.com/omartherealxd">Omartf14</a>
 </div>
 
 
-### Mejoras principales aplicadas:
-1. **Syntax Highlighting en Lua:** Todos tus ejemplos de código ahora tienen bloques ```` ```lua ```` para que GitHub los coloree automáticamente.
-2. **Badges y paleta visual:** Se agregaron insignias con los colores exactos de tu marca (`#FF6A00`, `#D94A00`, `#151515`) y muestras visuales de color en la tabla de *Visual Identity*.
-3. **Secciones colapsables (`<details>`):** La tabla de 23 componentes y los métodos de la API están dentro de desplegables para que el README no se vea saturado a primera vista.
-4. **Limpieza estructural:** Se corrigieron las tablas sin barras iniciales (`|`), los encabezados (`##`, `###`) y los enlaces directos hacia tus archivos de `/docs`.
+
 
 
