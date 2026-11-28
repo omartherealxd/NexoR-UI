@@ -1,0 +1,145 @@
+common.ok|OK|Aceptar|OK|OK|OK|OK|ОК|OK|확인|确定
+common.cancel|Cancel|Cancelar|Cancelar|Annuler|Abbrechen|Annulla|Отмена|キャンセル|취소|取消
+common.confirm|Confirm|Confirmar|Confirmar|Confirmer|Bestätigen|Conferma|Подтвердить|確認|확인|确认
+common.close|Close|Cerrar|Fechar|Fermer|Schließen|Chiudi|Закрыть|閉じる|닫기|关闭
+common.reset|Reset|Restablecer|Redefinir|Réinitialiser|Zurücksetzen|Ripristina|Сбросить|リセット|초기화|重置
+common.save|Save|Guardar|Salvar|Enregistrer|Speichern|Salva|Сохранить|保存|저장|保存
+common.load|Load|Cargar|Carregar|Charger|Laden|Carica|Загрузить|読み込み|불러오기|加载
+common.delete|Delete|Eliminar|Excluir|Supprimer|Löschen|Elimina|Удалить|削除|삭제|删除
+common.rename|Rename|Renombrar|Renomear|Renommer|Umbenennen|Rinomina|Переименовать|名前を変更|이름 변경|重命名
+common.send|Send|Enviar|Enviar|Envoyer|Senden|Invia|Отправить|送信|보내기|发送
+common.preview|Preview|Vista previa|Visualizar|Aperçu|Vorschau|Anteprima|Предпросмотр|プレビュー|미리보기|预览
+common.search|Search|Buscar|Pesquisar|Rechercher|Suchen|Cerca|Поиск|検索|검색|搜索
+common.auto|Automatic|Automático|Automático|Automatique|Automatisch|Automatico|Авто|自動|자동|自动
+common.on|On|Activado|Ligado|Activé|Ein|Attivo|Вкл.|オン|켬|开
+common.off|Off|Desactivado|Desligado|Désactivé|Aus|Disattivo|Выкл.|オフ|끔|关
+common.yes|Yes|Sí|Sim|Oui|Ja|Sì|Да|はい|예|是
+common.no|No|No|Não|Non|Nein|No|Нет|いいえ|아니요|否
+common.unavailable|Unavailable|No disponible|Indisponível|Indisponible|Nicht verfügbar|Non disponibile|Недоступно|利用不可|사용할 수 없음|不可用
+common.loading|Loading…|Cargando…|Carregando…|Chargement…|Wird geladen…|Caricamento…|Загрузка…|読み込み中…|불러오는 중…|加载中…
+tab.dashboard|Dashboard|Panel|Painel|Tableau de bord|Übersicht|Pannello|Главная|ダッシュボード|대시보드|仪表板
+tab.components|UI Components|Componentes UI|Componentes de UI|Composants UI|UI-Komponenten|Componenti UI|Компоненты UI|UIコンポーネント|UI 구성 요소|界面组件
+tab.appearance|Appearance|Apariencia|Aparência|Apparence|Darstellung|Aspetto|Внешний вид|外観|모양|外观
+tab.themes|Theme Studio|Estudio de temas|Estúdio de temas|Studio de thèmes|Theme-Studio|Studio temi|Студия тем|テーマスタジオ|테마 스튜디오|主题工作室
+tab.animations|Animation Studio|Estudio de animación|Estúdio de animação|Studio d’animation|Animationsstudio|Studio animazioni|Студия анимаций|アニメーションスタジオ|애니메이션 스튜디오|动画工作室
+tab.mobile|Mobile HUD|HUD móvil|HUD móvel|HUD mobile|Mobiles HUD|HUD mobile|Мобильный HUD|モバイルHUD|모바일 HUD|移动端 HUD
+tab.configs|Configuration Manager|Configuraciones|Configurações|Configurations|Konfigurationen|Configurazioni|Конфигурации|設定プロファイル|구성 관리자|配置管理
+tab.notifications|Notification Center|Notificaciones|Notificações|Notifications|Mitteilungen|Notifiche|Уведомления|通知センター|알림 센터|通知中心
+tab.settings|Settings|Ajustes|Definições|Paramètres|Einstellungen|Impostazioni|Настройки|設定|설정|设置
+tab.about|About NexoR|Acerca de NexoR|Sobre o NexoR|À propos de NexoR|Über NexoR|Informazioni su NexoR|О NexoR|NexoRについて|NexoR 정보|关于 NexoR
+dash.profile|Profile|Perfil|Perfil|Profil|Profil|Profilo|Профиль|プロフィール|프로필|个人资料
+dash.account|Account information|Información de la cuenta|Informações da conta|Informations du compte|Kontoinformationen|Informazioni account|Об аккаунте|アカウント情報|계정 정보|账户信息
+dash.userid|User ID|ID de usuario|ID do usuário|ID utilisateur|Benutzer-ID|ID utente|ID пользователя|ユーザーID|사용자 ID|用户 ID
+dash.country|Country or region|País o región|País ou região|Pays ou région|Land oder Region|Paese o regione|Страна или регион|国または地域|국가 또는 지역|国家或地区
+dash.language|Language|Idioma|Idioma|Langue|Sprache|Lingua|Язык|言語|언어|语言
+dash.rank|Rank|Rango|Cargo|Rang|Rang|Grado|Ранг|ランク|등급|等级
+dash.age|Account age|Antigüedad de la cuenta|Idade da conta|Ancienneté du compte|Kontoalter|Età dell’account|Возраст аккаунта|アカウント日数|계정 생성 기간|账户天数
+dash.days|%s days|%s días|%s dias|%s jours|%s Tage|%s giorni|%s дн.|%s日|%s일|%s 天
+dash.premium|Roblox Premium|Roblox Premium|Roblox Premium|Roblox Premium|Roblox Premium|Roblox Premium|Roblox Premium|Roblox Premium|Roblox 프리미엄|Roblox Premium
+dash.verified|Verified badge|Insignia verificada|Selo verificado|Badge vérifié|Verifiziert-Abzeichen|Badge verificato|Значок проверки|認証バッジ|인증 배지|认证徽章
+dash.input|Input|Controles|Entrada|Commandes|Eingabe|Comandi|Управление|入力方式|입력 방식|输入方式
+dash.touch|Touch|Táctil|Toque|Tactile|Touch|Touch|Сенсорное|タッチ|터치|触控
+dash.keyboard|Keyboard and mouse|Teclado y ratón|Teclado e mouse|Clavier et souris|Tastatur und Maus|Tastiera e mouse|Клавиатура и мышь|キーボードとマウス|키보드와 마우스|键盘和鼠标
+comp.interactive|Interactive components|Componentes interactivos|Componentes interativos|Composants interactifs|Interaktive Komponenten|Componenti interattivi|Интерактивные компоненты|操作コンポーネント|상호작용 구성 요소|交互组件
+comp.info|Informational components|Componentes informativos|Componentes informativos|Composants d’information|Informationskomponenten|Componenti informativi|Информационные компоненты|情報コンポーネント|정보 구성 요소|信息组件
+comp.advanced|Advanced components|Componentes avanzados|Componentes avançados|Composants avancés|Erweiterte Komponenten|Componenti avanzati|Расширенные компоненты|高度なコンポーネント|고급 구성 요소|高级组件
+app.scale|UI scale|Escala de la interfaz|Escala da interface|Échelle de l’interface|Oberflächengröße|Scala interfaccia|Масштаб интерфейса|UIの大きさ|UI 크기|界面缩放
+app.windowAlpha|Window transparency|Transparencia de ventana|Transparência da janela|Transparence de la fenêtre|Fenstertransparenz|Trasparenza finestra|Прозрачность окна|ウィンドウの透明度|창 투명도|窗口透明度
+app.bgAlpha|Background transparency|Transparencia del fondo|Transparência do fundo|Transparence du fond|Hintergrundtransparenz|Trasparenza sfondo|Прозрачность фона|背景の透明度|배경 투명도|背景透明度
+app.borders|Show borders|Mostrar bordes|Mostrar bordas|Afficher les bordures|Rahmen anzeigen|Mostra bordi|Показывать рамки|枠線を表示|테두리 표시|显示边框
+app.borderColor|Border color|Color de borde|Cor da borda|Couleur des bordures|Rahmenfarbe|Colore bordo|Цвет рамки|枠線の色|테두리 색상|边框颜色
+app.radius|Corner radius|Radio de esquinas|Raio dos cantos|Arrondi des coins|Eckenradius|Raggio angoli|Скругление углов|角の丸み|모서리 둥글기|圆角半径
+app.spacing|Element spacing|Espaciado|Espaçamento|Espacement|Elementabstand|Spaziatura|Отступы|要素の間隔|요소 간격|元素间距
+app.font|Font|Fuente|Fonte|Police|Schriftart|Carattere|Шрифт|フォント|글꼴|字体
+app.accent|Accent color|Color de acento|Cor de destaque|Couleur d’accent|Akzentfarbe|Colore principale|Акцентный цвет|アクセント色|강조 색상|强调色
+app.blur|Background blur|Desenfoque de fondo|Desfoque de fundo|Flou d’arrière-plan|Hintergrundunschärfe|Sfocatura sfondo|Размытие фона|背景のぼかし|배경 흐림|背景模糊
+app.blurHint|Blurs the whole game view while the window is open.|Desenfoca toda la vista del juego mientras la ventana está abierta.|Desfoca toda a visão do jogo enquanto a janela está aberta.|Floute toute la vue du jeu quand la fenêtre est ouverte.|Macht die ganze Spielansicht unscharf, solange das Fenster offen ist.|Sfoca tutta la visuale di gioco mentre la finestra è aperta.|Размывает весь игровой вид, пока окно открыто.|ウィンドウを開いている間、ゲーム画面全体をぼかします。|창이 열려 있는 동안 게임 화면 전체를 흐리게 합니다.|窗口打开时模糊整个游戏画面。
+theme.theme|Theme|Tema|Tema|Thème|Design|Tema|Тема|テーマ|테마|主题
+theme.primary|Primary color|Color principal|Cor principal|Couleur principale|Primärfarbe|Colore primario|Основной цвет|メインカラー|기본 색상|主色
+theme.secondary|Secondary color|Color secundario|Cor secundária|Couleur secondaire|Sekundärfarbe|Colore secondario|Дополнительный цвет|サブカラー|보조 색상|辅色
+theme.background|Background|Fondo|Fundo|Arrière-plan|Hintergrund|Sfondo|Фон|背景|배경|背景
+theme.surface|Secondary background|Fondo secundario|Fundo secundário|Fond secondaire|Zweiter Hintergrund|Sfondo secondario|Вторичный фон|サブ背景|보조 배경|次级背景
+theme.panel|Panel background|Fondo de paneles|Fundo dos painéis|Fond des panneaux|Panel-Hintergrund|Sfondo pannelli|Фон панелей|パネル背景|패널 배경|面板背景
+theme.element|Element background|Fondo de elementos|Fundo dos elementos|Fond des éléments|Element-Hintergrund|Sfondo elementi|Фон элементов|要素の背景|요소 배경|元素背景
+theme.name|Custom theme name|Nombre del tema|Nome do tema|Nom du thème|Name des Designs|Nome del tema|Название темы|テーマ名|테마 이름|主题名称
+theme.save|Save theme|Guardar tema|Salvar tema|Enregistrer le thème|Design speichern|Salva tema|Сохранить тему|テーマを保存|테마 저장|保存主题
+theme.delete|Delete custom theme|Eliminar tema propio|Excluir tema personalizado|Supprimer le thème perso|Eigenes Design löschen|Elimina tema personalizzato|Удалить свою тему|カスタムテーマを削除|사용자 테마 삭제|删除自定义主题
+theme.reset|Reset theme|Restablecer tema|Redefinir tema|Réinitialiser le thème|Design zurücksetzen|Ripristina tema|Сбросить тему|テーマをリセット|테마 초기화|重置主题
+theme.saved|Theme saved|Tema guardado|Tema salvo|Thème enregistré|Design gespeichert|Tema salvato|Тема сохранена|テーマを保存しました|테마를 저장했습니다|主题已保存
+theme.deleted|Theme deleted|Tema eliminado|Tema excluído|Thème supprimé|Design gelöscht|Tema eliminato|Тема удалена|テーマを削除しました|테마를 삭제했습니다|主题已删除
+theme.invalid|Enter a new theme name|Escribe un nombre de tema nuevo|Digite um novo nome de tema|Saisissez un nouveau nom|Neuen Design-Namen eingeben|Inserisci un nuovo nome|Введите новое название|新しいテーマ名を入力してください|새 테마 이름을 입력하세요|请输入新的主题名称
+theme.preview|Live preview|Vista previa en vivo|Prévia ao vivo|Aperçu en direct|Live-Vorschau|Anteprima dal vivo|Предпросмотр|ライブプレビュー|실시간 미리보기|实时预览
+theme.previewText|Changes apply to every component right away.|Los cambios se aplican al instante a todos los componentes.|As mudanças se aplicam na hora a todos os componentes.|Les changements s’appliquent aussitôt à tous les composants.|Änderungen gelten sofort für alle Komponenten.|Le modifiche si applicano subito a ogni componente.|Изменения сразу применяются ко всем компонентам.|変更はすべてのコンポーネントにすぐ反映されます。|변경 사항은 모든 구성 요소에 바로 적용됩니다.|更改会立即应用到所有组件。
+anim.enable|Animations|Animaciones|Animações|Animations|Animationen|Animazioni|Анимации|アニメーション|애니메이션|动画
+anim.intensity|Intensity|Intensidad|Intensidade|Intensité|Intensität|Intensità|Интенсивность|強さ|강도|强度
+anim.type|Animation|Animación|Animação|Animation|Animation|Animazione|Анимация|対象|애니메이션 종류|动画类型
+anim.duration|Duration|Duración|Duração|Durée|Dauer|Durata|Длительность|長さ|지속 시간|时长
+anim.style|Easing style|Estilo de transición|Estilo de easing|Style d’interpolation|Easing-Stil|Stile di easing|Стиль сглаживания|イージング形式|이징 스타일|缓动样式
+anim.direction|Easing direction|Dirección de transición|Direção do easing|Sens d’interpolation|Easing-Richtung|Direzione di easing|Направление сглаживания|イージング方向|이징 방향|缓动方向
+anim.typeEnabled|Enable this animation|Activar esta animación|Ativar esta animação|Activer cette animation|Diese Animation aktivieren|Attiva questa animazione|Включить эту анимацию|このアニメーションを有効化|이 애니메이션 사용|启用此动画
+anim.reset|Reset animations|Restablecer animaciones|Redefinir animações|Réinitialiser les animations|Animationen zurücksetzen|Ripristina animazioni|Сбросить анимации|アニメーションをリセット|애니메이션 초기화|重置动画
+mobile.mode|Mobile mode|Modo móvil|Modo móvel|Mode mobile|Mobilmodus|Modalità mobile|Мобильный режим|モバイルモード|모바일 모드|移动模式
+mobile.compact|Compact mode|Modo compacto|Modo compacto|Mode compact|Kompaktmodus|Modalità compatta|Компактный режим|コンパクトモード|간략 모드|紧凑模式
+mobile.floating|Floating button|Botón flotante|Botão flutuante|Bouton flottant|Schwebende Taste|Pulsante mobile|Плавающая кнопка|フローティングボタン|플로팅 버튼|悬浮按钮
+mobile.size|Button size|Tamaño del botón|Tamanho do botão|Taille du bouton|Tastengröße|Dimensione pulsante|Размер кнопки|ボタンの大きさ|버튼 크기|按钮大小
+mobile.resetPos|Reset button position|Restablecer posición del botón|Redefinir posição do botão|Replacer le bouton|Tastenposition zurücksetzen|Ripristina posizione pulsante|Сбросить положение кнопки|ボタン位置をリセット|버튼 위치 초기화|重置按钮位置
+mobile.hide|Hide window|Ocultar ventana|Ocultar janela|Masquer la fenêtre|Fenster ausblenden|Nascondi finestra|Скрыть окно|ウィンドウを隠す|창 숨기기|隐藏窗口
+mobile.hint|Drag the floating button anywhere. Tap it to show or hide the window.|Arrastra el botón flotante donde quieras. Tócalo para mostrar u ocultar la ventana.|Arraste o botão flutuante para onde quiser. Toque para mostrar ou ocultar a janela.|Faites glisser le bouton flottant. Touchez-le pour afficher ou masquer la fenêtre.|Zieh die Taste beliebig. Tippe darauf, um das Fenster ein- oder auszublenden.|Trascina il pulsante dove vuoi. Toccalo per mostrare o nascondere la finestra.|Перетащите кнопку в любое место. Нажмите, чтобы показать или скрыть окно.|ボタンは自由に移動できます。タップでウィンドウを表示/非表示にします。|버튼을 원하는 곳으로 끌어 놓으세요. 누르면 창을 열고 닫습니다.|可将悬浮按钮拖到任意位置，点按即可显示或隐藏窗口。
+config.storage|Storage|Almacenamiento|Armazenamento|Stockage|Speicher|Archiviazione|Хранилище|保存先|저장소|存储
+config.persistent|Saved to your account|Se guarda en tu cuenta|Salvo na sua conta|Enregistré sur votre compte|In deinem Konto gespeichert|Salvato nel tuo account|Сохраняется в аккаунте|アカウントに保存されます|계정에 저장됩니다|保存到你的账户
+config.session|This session only. Add the storage server script to keep profiles.|Solo en esta sesión. Añade el script de servidor para conservar los perfiles.|Somente nesta sessão. Adicione o script de servidor para manter os perfis.|Session en cours uniquement. Ajoutez le script serveur pour conserver les profils.|Nur diese Sitzung. Füge das Server-Skript hinzu, um Profile zu behalten.|Solo per questa sessione. Aggiungi lo script server per conservare i profili.|Только на эту сессию. Добавьте серверный скрипт, чтобы сохранять профили.|このセッションのみです。保持するにはサーバースクリプトを追加してください。|이번 세션에만 유지됩니다. 저장하려면 서버 스크립트를 추가하세요.|仅本次会话有效。添加服务器脚本即可长期保存。
+config.profile|Profile|Perfil|Perfil|Profil|Profil|Profilo|Профиль|プロファイル|프로필|配置档
+config.name|Profile name|Nombre del perfil|Nome do perfil|Nom du profil|Profilname|Nome profilo|Имя профиля|プロファイル名|프로필 이름|配置名称
+config.setDefault|Set as default|Usar por defecto|Definir como padrão|Définir par défaut|Als Standard festlegen|Imposta come predefinito|Сделать основным|既定にする|기본값으로 설정|设为默认
+config.autoLoad|Load default profile on start|Cargar el perfil por defecto al iniciar|Carregar perfil padrão ao iniciar|Charger le profil par défaut au démarrage|Standardprofil beim Start laden|Carica il profilo predefinito all’avvio|Загружать основной профиль при запуске|起動時に既定を読み込む|시작할 때 기본 프로필 불러오기|启动时加载默认配置
+config.default|Default: %s|Por defecto: %s|Padrão: %s|Par défaut : %s|Standard: %s|Predefinito: %s|Основной: %s|既定: %s|기본값: %s|默认：%s
+config.saved|Profile saved|Perfil guardado|Perfil salvo|Profil enregistré|Profil gespeichert|Profilo salvato|Профиль сохранён|保存しました|프로필을 저장했습니다|配置已保存
+config.loaded|Profile loaded|Perfil cargado|Perfil carregado|Profil chargé|Profil geladen|Profilo caricato|Профиль загружен|読み込みました|프로필을 불러왔습니다|配置已加载
+config.deleted|Profile deleted|Perfil eliminado|Perfil excluído|Profil supprimé|Profil gelöscht|Profilo eliminato|Профиль удалён|削除しました|프로필을 삭제했습니다|配置已删除
+config.renamed|Profile renamed|Perfil renombrado|Perfil renomeado|Profil renommé|Profil umbenannt|Profilo rinominato|Профиль переименован|名前を変更しました|이름을 변경했습니다|配置已重命名
+config.resetDone|Interface reset|Interfaz restablecida|Interface redefinida|Interface réinitialisée|Oberfläche zurückgesetzt|Interfaccia ripristinata|Интерфейс сброшен|リセットしました|초기화했습니다|界面已重置
+config.defaultSet|Default profile set|Perfil por defecto definido|Perfil padrão definido|Profil par défaut défini|Standardprofil festgelegt|Profilo predefinito impostato|Основной профиль выбран|既定を設定しました|기본 프로필을 설정했습니다|已设置默认配置
+config.error|Configuration error|Error de configuración|Erro de configuração|Erreur de configuration|Konfigurationsfehler|Errore di configurazione|Ошибка конфигурации|設定エラー|구성 오류|配置错误
+config.deleteAsk|Delete profile “%s”?|¿Eliminar el perfil «%s»?|Excluir o perfil “%s”?|Supprimer le profil « %s » ?|Profil „%s“ löschen?|Eliminare il profilo “%s”?|Удалить профиль «%s»?|「%s」を削除しますか？|“%s” 프로필을 삭제할까요?|删除配置“%s”？
+notif.type|Type|Tipo|Tipo|Type|Typ|Tipo|Тип|種類|유형|类型
+notif.title|Title|Título|Título|Titre|Titel|Titolo|Заголовок|タイトル|제목|标题
+notif.description|Description|Descripción|Descrição|Description|Beschreibung|Descrizione|Описание|説明|설명|描述
+notif.duration|Duration|Duración|Duração|Durée|Dauer|Durata|Длительность|表示時間|표시 시간|持续时间
+notif.position|Position|Posición|Posição|Position|Position|Posizione|Положение|表示位置|위치|位置
+notif.color|Custom color|Color personalizado|Cor personalizada|Couleur personnalisée|Eigene Farbe|Colore personalizzato|Свой цвет|カスタム色|사용자 색상|自定义颜色
+notif.history|History|Historial|Histórico|Historique|Verlauf|Cronologia|История|履歴|기록|历史记录
+notif.clear|Clear all|Borrar todo|Limpar tudo|Tout effacer|Alle löschen|Cancella tutto|Очистить всё|すべて消去|모두 지우기|全部清除
+notif.empty|No notifications yet|Aún no hay notificaciones|Nenhuma notificação ainda|Aucune notification pour l’instant|Noch keine Mitteilungen|Ancora nessuna notifica|Уведомлений пока нет|通知はまだありません|아직 알림이 없습니다|暂无通知
+notif.test|Test notification|Notificación de prueba|Notificação de teste|Notification de test|Testmitteilung|Notifica di prova|Тестовое уведомление|テスト通知|테스트 알림|测试通知
+notif.testBody|This is how your notifications will look.|Así se verán tus notificaciones.|É assim que suas notificações vão aparecer.|Voici à quoi ressembleront vos notifications.|So sehen deine Mitteilungen aus.|Ecco come appariranno le notifiche.|Так будут выглядеть ваши уведомления.|通知はこのように表示されます。|알림은 이렇게 표시됩니다.|通知将以这种样式显示。
+pos.TopRight|Top right|Arriba derecha|Superior direita|En haut à droite|Oben rechts|In alto a destra|Сверху справа|右上|오른쪽 위|右上
+pos.TopLeft|Top left|Arriba izquierda|Superior esquerda|En haut à gauche|Oben links|In alto a sinistra|Сверху слева|左上|왼쪽 위|左上
+pos.BottomRight|Bottom right|Abajo derecha|Inferior direita|En bas à droite|Unten rechts|In basso a destra|Снизу справа|右下|오른쪽 아래|右下
+pos.BottomLeft|Bottom left|Abajo izquierda|Inferior esquerda|En bas à gauche|Unten links|In basso a sinistra|Снизу слева|左下|왼쪽 아래|左下
+type.Success|Success|Éxito|Sucesso|Succès|Erfolg|Successo|Успех|成功|성공|成功
+type.Error|Error|Error|Erro|Erreur|Fehler|Errore|Ошибка|エラー|오류|错误
+type.Warning|Warning|Advertencia|Aviso|Avertissement|Warnung|Avviso|Предупреждение|警告|경고|警告
+type.Info|Information|Información|Informação|Information|Information|Informazione|Информация|情報|정보|信息
+type.Custom|Custom|Personalizada|Personalizada|Personnalisée|Benutzerdefiniert|Personalizzata|Своё|カスタム|사용자 지정|自定义
+set.general|General|General|Geral|Général|Allgemein|Generali|Общие|全般|일반|常规
+set.defaultTheme|Default theme|Tema por defecto|Tema padrão|Thème par défaut|Standarddesign|Tema predefinito|Тема по умолчанию|既定のテーマ|기본 테마|默认主题
+set.language|Language|Idioma|Idioma|Langue|Sprache|Lingua|Язык|言語|언어|语言
+set.toggleKey|Show or hide key|Tecla para mostrar u ocultar|Tecla para mostrar ou ocultar|Touche afficher/masquer|Taste zum Ein-/Ausblenden|Tasto mostra/nascondi|Клавиша показа/скрытия|表示切り替えキー|표시/숨김 키|显示/隐藏按键
+set.reopen|Close and reopen|Cerrar y volver a abrir|Fechar e reabrir|Fermer et rouvrir|Schließen und neu öffnen|Chiudi e riapri|Закрыть и открыть|閉じて再表示|닫았다가 다시 열기|关闭并重新打开
+set.reset|Reset interface|Restablecer interfaz|Redefinir interface|Réinitialiser l’interface|Oberfläche zurücksetzen|Ripristina interfaccia|Сбросить интерфейс|UIをリセット|UI 초기화|重置界面
+set.resetAsk|Reset every setting to its default?|¿Restablecer todos los ajustes?|Redefinir todas as definições?|Réinitialiser tous les paramètres ?|Alle Einstellungen zurücksetzen?|Ripristinare tutte le impostazioni?|Сбросить все настройки?|すべての設定を初期化しますか？|모든 설정을 초기화할까요?|将所有设置恢复默认？
+set.notifications|Notifications|Notificaciones|Notificações|Notifications|Mitteilungen|Notifiche|Уведомления|通知|알림|通知
+set.notifEnabled|Show notifications|Mostrar notificaciones|Mostrar notificações|Afficher les notifications|Mitteilungen anzeigen|Mostra notifiche|Показывать уведомления|通知を表示|알림 표시|显示通知
+set.configs|Configuration|Configuración|Configuração|Configuration|Konfiguration|Configurazione|Конфигурация|構成|구성|配置
+set.openConfigs|Open Configuration Manager|Abrir configuraciones|Abrir configurações|Ouvrir les configurations|Konfigurationen öffnen|Apri configurazioni|Открыть конфигурации|設定プロファイルを開く|구성 관리자 열기|打开配置管理
+about.version|Version|Versión|Versão|Version|Version|Versione|Версия|バージョン|버전|版本
+about.developer|Developer|Desarrollador|Desenvolvedor|Développeur|Entwickler|Sviluppatore|Разработчик|開発者|개발자|开发者
+about.owner|Owner|Propietario|Proprietário|Propriétaire|Eigentümer|Proprietario|Владелец|所有者|소유자|所有者
+about.description|A black and orange Roblox UI library with themes, animations, ten languages and configuration profiles.|Biblioteca de interfaz para Roblox en negro y naranja, con temas, animaciones, diez idiomas y perfiles.|Biblioteca de interface para Roblox em preto e laranja, com temas, animações, dez idiomas e perfis.|Bibliothèque d’interface Roblox noir et orange : thèmes, animations, dix langues et profils.|Schwarz-orange UI-Bibliothek für Roblox mit Designs, Animationen, zehn Sprachen und Profilen.|Libreria UI per Roblox nera e arancione, con temi, animazioni, dieci lingue e profili.|Чёрно-оранжевая UI-библиотека для Roblox: темы, анимации, десять языков и профили.|テーマ、アニメーション、10言語、設定プロファイルを備えた黒とオレンジのRoblox向けUIライブラリです。|테마, 애니메이션, 10개 언어, 구성 프로필을 갖춘 검정·주황 Roblox UI 라이브러리입니다.|黑橙配色的 Roblox 界面库，支持主题、动画、十种语言和配置档。
+about.credits|Credits|Créditos|Créditos|Crédits|Mitwirkende|Crediti|Благодарности|クレジット|크레딧|鸣谢
+about.license|License|Licencia|Licença|Licence|Lizenz|Licenza|Лицензия|ライセンス|라이선스|许可
+about.docs|Documentation|Documentación|Documentação|Documentation|Dokumentation|Documentazione|Документация|ドキュメント|문서|文档
+about.docsText|Included in the docs folder of the package. No online documentation yet.|Incluida en la carpeta docs del paquete. Aún no hay documentación en línea.|Incluída na pasta docs do pacote. Ainda sem documentação online.|Dans le dossier docs du paquet. Pas encore de documentation en ligne.|Im Ordner docs des Pakets. Noch keine Online-Dokumentation.|Nella cartella docs del pacchetto. Documentazione online non ancora disponibile.|В папке docs пакета. Онлайн-документации пока нет.|パッケージのdocsフォルダーにあります。オンライン版はまだありません。|패키지의 docs 폴더에 있습니다. 온라인 문서는 아직 없습니다.|位于软件包的 docs 文件夹中，暂无在线文档。
+window.reopenHint|Press %s or tap the floating button to reopen.|Pulsa %s o toca el botón flotante para volver a abrir.|Pressione %s ou toque no botão flutuante para reabrir.|Appuyez sur %s ou touchez le bouton flottant pour rouvrir.|Drücke %s oder tippe auf die schwebende Taste.|Premi %s o tocca il pulsante mobile per riaprire.|Нажмите %s или плавающую кнопку, чтобы открыть.|%sキーかフローティングボタンで再表示できます。|%s 키나 플로팅 버튼으로 다시 열 수 있습니다.|按 %s 或点按悬浮按钮重新打开。
+window.noResults|No matching components|Ningún componente coincide|Nenhum componente encontrado|Aucun composant trouvé|Keine passenden Komponenten|Nessun componente trovato|Ничего не найдено|該当する項目がありません|일치하는 항목이 없습니다|没有匹配的组件
+comp.callback|Callback received: %s|Callback recibido: %s|Callback recebido: %s|Callback reçu : %s|Callback empfangen: %s|Callback ricevuto: %s|Получен callback: %s|コールバックを受信: %s|콜백 수신: %s|收到回调：%s

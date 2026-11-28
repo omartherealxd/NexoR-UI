@@ -1,0 +1,16 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Roblox Studio files are not part of this project
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+
+# Local scratch
+*.log
+*.tmp
+__pycache__/
