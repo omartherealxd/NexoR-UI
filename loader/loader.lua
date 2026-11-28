@@ -1,10 +1,7 @@
 --[[
 	NexoR UI Library | loader
 	Small bootstrap: downloads the NexoR distribution file from GitHub, checks it and returns the library.
-	It does not contain the library itself.
-
-	Usage (stable channel, pinned to the release this loader belongs to):
-		local NexoR = loadstring(game:HttpGet("https://raw.githubusercontent.com/YOUR_GITHUB_USER/YOUR_REPO/main/loader/loader.lua"))()
+	It does not contain the library.
 
 	Options (a table passed to the chunk):
 		local NexoR = loadstring(game:HttpGet(LOADER_URL))({
@@ -77,7 +74,7 @@ local okFetch, body = pcall(function()
 	return game:HttpGet(url)
 end)
 if not okFetch then
-	local hint = base:find("YOUR_GITHUB_USER", 1, true)
+	local hint = base:find("omartherealxd/NexoR-UI", 1, true)
 		and " (this loader still has the placeholder repository: set REPO in loader/loader.lua)"
 		or " (check the URL, that the ref '" .. ref .. "' exists, and that HTTP requests are allowed)"
 	fail("download failed for " .. url .. ": " .. tostring(body) .. hint)
