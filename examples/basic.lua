@@ -1,6 +1,6 @@
 -- NexoR basic example. Needs an environment with loadstring and game:HttpGet (see docs/Runtime.md).
 -- Replace the URL with the raw URL of loader/loader.lua in the official repository.
-local NexoR = loadstring(game:HttpGet("https://raw.githubusercontent.com/YOUR_GITHUB_USER/YOUR_REPO/main/loader/loader.lua"))()
+local NexoR = loadstring(game:HttpGet("https://raw.githubusercontent.com/omartherealxd/NexoR-UI/main/loader/loader.lua"))()
 
 -- Developer strings: add them per language, then use NameKey. Missing languages fall back to English.
 NexoR:AddTranslations("en", { ["game.hints"] = "Show hints", ["game.volume"] = "Music volume" })
