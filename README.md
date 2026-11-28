@@ -8,7 +8,7 @@ Current stable version: **1.0.0** (see [CHANGELOG.md](CHANGELOG.md)).
 ## Installation
 
 <!-- placeholder-note -->
-> The repository URL is not final yet. Replace `YOUR_GITHUB_USER/YOUR_REPO` with the official repository
+> The repository URL is not final yet. Replace `omartherealxd/NexoR-UI` with the official repository
 > (or run `python3 tools/configure_repo.py <user> <repo>` once, see [docs/Publishing.md](docs/Publishing.md)).
 <!-- /placeholder-note -->
 
