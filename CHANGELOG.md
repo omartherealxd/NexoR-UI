@@ -33,12 +33,6 @@ themes, animations, localization and configuration behavior as the original Robl
 - `examples/Example.client.lua` became `examples/basic.lua` and loads NexoR through the loader.
 - Rank assignments, About Me text and asset ids are fixed when `dist/` is built (see `docs/Runtime.md`).
 
-### Removed
-
-- Roblox Studio model files `dist/NexoR.rbxmx`, `dist/NexoRExample.rbxmx`, `dist/NexoRStorage.rbxmx`.
-- `tools/build_rbxmx.py` and the Rojo project `default.project.json`.
-- Studio insertion instructions.
-
 ### Previous release notes (original module release, 1.0.0)
 
 - Window with sidebar, drag, minimize, close/reopen, floating button, responsive and mobile layouts.
