@@ -1,115 +1,156 @@
+
 --[[
-	NexoR UI Library | loader
-	Small bootstrap: downloads the NexoR distribution file from GitHub, checks it and returns the library.
-	It does not contain the library.
-
-	Options (a table passed to the chunk):
-		local NexoR = loadstring(game:HttpGet(LOADER_URL))({
-			Version  = "1.0.0",  -- load that exact release (git tag v1.0.0)
-			Channel  = "stable", -- "stable" (default) or "dev" (development branch, may change at any time)
-			Minified = false,    -- true loads dist/NexoR.min.lua (comments and indentation removed)
-			BaseUrl  = nil,      -- override the raw base URL, e.g. for a fork or mirror
-		})
-
-	Needs an environment with `loadstring` and `game:HttpGet`. Errors are raised as "[NexoR Loader] ...".
+    NexoR UI | Universal Loader
+    Repository: omartherealxd/NexoR-UI
 ]]
 
--- Set these two lines once, when the official repository exists (tools/configure_repo.py does it for you).
 local REPO = "omartherealxd/NexoR-UI"
 local BASE_URL = "https://raw.githubusercontent.com/" .. REPO
 
--- Written by tools/build.py from the VERSION file. The default load is this exact release.
 local STABLE_VERSION = "1.0.0"
 local DEV_BRANCH = "dev"
+local MAIN_BRANCH = "main"
 
 local function fail(message)
-	error("[NexoR Loader] " .. message, 0)
+    error("[NexoR Loader] " .. tostring(message), 0)
 end
 
 local options = ...
+
 if options == nil then
-	options = {}
+    options = {}
 elseif type(options) ~= "table" then
-	fail("options must be a table, got " .. type(options))
+    fail("Options must be a table")
 end
 
 local channel = options.Channel or "stable"
+
 if channel ~= "stable" and channel ~= "dev" then
-	fail("unknown Channel '" .. tostring(channel) .. "' (use \"stable\" or \"dev\")")
+    fail("Unknown channel: " .. tostring(channel))
 end
-if options.Version ~= nil and (type(options.Version) ~= "string" or not options.Version:match("^%d+%.%d+%.%d+[%w%.%-]*$")) then
-	fail("Version must look like \"1.0.0\", got " .. tostring(options.Version))
-end
-if options.Version ~= nil and channel == "dev" then
-	fail("Version and Channel = \"dev\" cannot be combined")
+
+if options.Version ~= nil then
+    if type(options.Version) ~= "string"
+        or not options.Version:match("^%d+%.%d+%.%d+[%w%.%-]*$") then
+        fail("Invalid version format")
+    end
+
+    if channel == "dev" then
+        fail("Version cannot be combined with dev channel")
+    end
 end
 
 if type(loadstring) ~= "function" then
-	fail("this environment has no loadstring, so NexoR cannot be loaded from GitHub")
-end
-local okGame, httpGet = pcall(function()
-	return game.HttpGet
-end)
-if not okGame or type(httpGet) ~= "function" then
-	fail("this environment has no game:HttpGet, so NexoR cannot be downloaded")
+    fail("loadstring is not supported in this environment")
 end
 
-local expectedVersion = options.Version
-local ref
+local expectedVersion = options.Version or STABLE_VERSION
+local fileName = options.Minified and "NexoR.min.lua" or "NexoR.lua"
+
+local refs
+
 if channel == "dev" then
-	ref = DEV_BRANCH
+    refs = { DEV_BRANCH }
 else
-	expectedVersion = expectedVersion or STABLE_VERSION
-	ref = "v" .. expectedVersion
+    refs = {
+        "v" .. expectedVersion,
+        MAIN_BRANCH
+    }
 end
 
 local base = options.BaseUrl or BASE_URL
+
 if type(base) ~= "string" or base == "" then
-	fail("BaseUrl must be a non-empty string")
+    fail("Invalid BaseUrl")
 end
+
 base = base:gsub("/+$", "")
-local url = ("%s/%s/dist/%s"):format(base, ref, options.Minified and "NexoR.min.lua" or "NexoR.lua")
 
-local okFetch, body = pcall(function()
-	return game:HttpGet(url)
-end)
-if not okFetch then
-	local hint = base:find("omartherealxd/NexoR-UI", 1, true)
-		and " (this loader still has the placeholder repository: set REPO in loader/loader.lua)"
-		or " (check the URL, that the ref '" .. ref .. "' exists, and that HTTP requests are allowed)"
-	fail("download failed for " .. url .. ": " .. tostring(body) .. hint)
-end
-if type(body) ~= "string" or body == "" then
-	fail("empty response from " .. url)
-end
--- raw.githubusercontent.com answers a missing file with the plain text "404: Not Found".
-if #body < 200 and body:match("^%s*4%d%d:") then
-	fail("GitHub returned '" .. body:gsub("%s+$", "") .. "' for " .. url .. " (does ref '" .. ref .. "' exist and contain dist/?)")
+local function download(ref)
+    local url = string.format(
+        "%s/%s/dist/%s",
+        base,
+        ref,
+        fileName
+    )
+
+    local ok, result = pcall(function()
+        return game:HttpGet(url)
+    end)
+
+    if not ok then
+        return nil, tostring(result)
+    end
+
+    if type(result) ~= "string" or result == "" then
+        return nil, "Empty response"
+    end
+
+    if #result < 200 and result:match("^%s*4%d%d:") then
+        return nil, "HTTP 404: " .. url
+    end
+
+    return result, url
 end
 
-local chunk, compileError = loadstring(body, "=NexoR")
+local source
+local sourceURL
+local errors = {}
+
+for _, ref in ipairs(refs) do
+    local body, result = download(ref)
+
+    if body then
+        source = body
+        sourceURL = result
+        break
+    else
+        table.insert(errors, tostring(result))
+    end
+end
+
+if not source then
+    fail(
+        "Unable to download NexoR.\n"
+        .. table.concat(errors, "\n")
+        .. "\nCheck that dist/" .. fileName
+        .. " exists in your GitHub repository."
+    )
+end
+
+local chunk, compileError = loadstring(source, "=NexoR")
+
 if not chunk then
-	fail("downloaded file does not compile: " .. tostring(compileError))
-end
-local okRun, library = pcall(chunk)
-if not okRun then
-	fail("NexoR failed to initialize: " .. tostring(library))
+    fail("Downloaded file has invalid Lua syntax: " .. tostring(compileError))
 end
 
--- Never hand back something that is only part of the library.
+local ok, library = pcall(chunk)
+
+if not ok then
+    fail("NexoR initialization failed: " .. tostring(library))
+end
+
 if type(library) ~= "table" then
-	fail("NexoR returned " .. type(library) .. " instead of the library table")
+    fail("NexoR did not return a library table")
 end
-for _, name in ipairs({ "CreateWindow", "Notify", "RegisterTheme", "AddTranslations", "GetRank", "SetVerificationProvider", "Destroy" }) do
-	if type(library[name]) ~= "function" then
-		fail("the downloaded library is incomplete: missing method " .. name)
-	end
+
+if type(library.CreateWindow) ~= "function" then
+    fail("Downloaded library is incomplete: CreateWindow is missing")
 end
+
 if type(library.Version) ~= "string" then
-	fail("the downloaded library has no Version")
+    fail("Downloaded library has no version information")
 end
-if expectedVersion and library.Version ~= expectedVersion then
-	fail("expected NexoR " .. expectedVersion .. " but " .. url .. " contains " .. library.Version)
+
+if channel == "stable" and library.Version ~= expectedVersion then
+    fail(
+        "Version mismatch. Expected "
+        .. expectedVersion
+        .. ", received "
+        .. library.Version
+        .. ". Source: "
+        .. sourceURL
+    )
 end
 
 return library
